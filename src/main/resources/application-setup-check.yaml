@@ -1,0 +1,7 @@
+# Active only with --spring.profiles.active=setup-check (used by verify-setup.cmd / verify-setup.sh).
+spring:
+  main:
+    banner-mode: "off"
+logging:
+  level:
+    root: WARN

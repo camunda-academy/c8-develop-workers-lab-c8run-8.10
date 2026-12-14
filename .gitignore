@@ -1,0 +1,14 @@
+.DS_Store
+.vscode
+.idea/
+target/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+bin/
+obj/
+
+# API client credentials ("Env Vars" download): never commit
+camunda.env
+*.env
